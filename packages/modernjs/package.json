@@ -132,7 +132,7 @@
   },
   "devDependencies": {
     "@module-federation/manifest": "workspace:*",
-    "@modern-js/core": "2.68.2",
+    "@modern-js/core": "2.68.9",
     "@rsbuild/core": "1.3.21",
     "@modern-js/app-tools": "2.68.2",
     "@modern-js/server-runtime": "2.68.2",
